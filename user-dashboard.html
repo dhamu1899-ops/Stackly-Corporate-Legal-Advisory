@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Client Dashboard | Stackly, Salem</title>
+<meta name="description" content="Client dashboard for Stackly. Track your cases, appointments and documents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash-page">
+
+  <div id="loader">
+    <div class="loader-mark">
+      <div class="loader-ring"></div>
+      <img src="assets/logo.svg" alt="Stackly logo" class="loader-logo-img">
+    </div>
+    <div class="loader-brand-name">Stackly</div>
+    <div class="loader-tag">Corporate Legal Advisory</div>
+    <div class="loader-sub">Preparing your consultation</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <div class="dash-body">
+  <div class="dash-shell">
+  <aside class="dash-sidebar">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.svg" alt="Stackly logo" class="brand-logo">
+      <span class="brand-text"><span class="name">Stackly</span><span class="tag">Corporate Legal Advisory</span></span>
+    </a>
+    <div class="dash-nav-label">Menu</div>
+    <nav class="dash-nav">
+        <a href="#" data-target="sec-overview" class="active"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>Overview</a>
+        <a href="#" data-target="sec-cases" class=""><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19V5a2 2 0 012-2h9l5 5v11a2 2 0 01-2 2H6a2 2 0 01-2-2z"/><path d="M14 3v5h5M8 13h8M8 17h5"/></svg>My Cases</a>
+        <a href="#" data-target="sec-appointments" class=""><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Appointments</a>
+        <a href="#" data-target="sec-documents" class=""><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>Documents</a>
+        <a href="#" data-target="sec-messages" class=""><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Messages</a>
+        <a href="#" data-target="sec-settings" class=""><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 004.6 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.6a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9c.23.5.7.85 1.25 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>Settings</a>
+    </nav>
+    <a href="index.html" class="dash-logout">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+      Logout
+    </a>
+  </aside>
+
+    <main class="dash-main">
+      <div class="dash-topbar">
+        <div><h1>Welcome back, <span class="js-welcome-name">Priya</span></h1><p>Here is what&rsquo;s happening with your matters today.</p></div>
+        <div class="dash-user-badge">
+          <div class="dash-user-avatar">P</div>
+          <div>
+            <strong>Priya Ramaswamy</strong>
+            <span class="role">Client Login</span>
+            <span class="mail">priya.r@example.com</span>
+          </div>
+        </div>
+
+      </div>
+      <section id="sec-overview" class="dash-section active">
+        <div class="dash-quick-actions">
+          <a href="#" data-target="sec-appointments" class="qa-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book Appointment</a>
+          <a href="#" data-target="sec-messages" class="qa-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>Message Advocate</a>
+          <a href="#" data-target="sec-documents" class="qa-link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>Upload Document</a>
+        </div>
+        <div class="dash-stats">
+          <div class="dstat"><div class="num">3</div><div class="lbl">Active Cases</div></div>
+          <div class="dstat"><div class="num">2</div><div class="lbl">Upcoming Appointments</div></div>
+          <div class="dstat"><div class="num">14</div><div class="lbl">Documents on File</div></div>
+          <div class="dstat"><div class="num">1</div><div class="lbl">Unread Messages</div></div>
+        </div>
+        <div class="dash-grid">
+          <div>
+            <div class="dash-panel">
+              <h3>My Cases</h3>
+              <table class="dtable">
+                <thead><tr><th>Case</th><th>Practice Area</th><th>Advocate</th><th>Status</th></tr></thead>
+                <tbody>
+                  <tr><td>Property Title Verification</td><td>Property Law</td><td>Arjun Mehta</td><td><span class="pill progress">In Progress</span></td></tr>
+                  <tr><td>Commercial Lease Review</td><td>Corporate Law</td><td>R. Bhaskaran</td><td><span class="pill open">Open</span></td></tr>
+                  <tr><td>Trademark Filing</td><td>Intellectual Property</td><td>Kavitha Rajendran</td><td><span class="pill closed">Closed</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="dash-panel">
+              <h3>Case Progress</h3>
+              <p style="margin-bottom:6px;font-size:13.5px;">Property Title Verification</p>
+              <div class="progress-track"><div class="progress-fill" data-value="65"></div></div>
+              <p style="margin:18px 0 6px;font-size:13.5px;">Commercial Lease Review</p>
+              <div class="progress-track"><div class="progress-fill" data-value="30"></div></div>
+            </div>
+          </div>
+          <div>
+            <div class="dash-panel">
+              <h3>Upcoming Appointments</h3>
+              <ul class="dash-list">
+                <li><div class="who"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=100&auto=format&fit=crop" alt="Arjun Mehta">Arjun Mehta</div><span>Jul 12, 11:00 AM</span></li>
+                <li><div class="who"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=100&auto=format&fit=crop" alt="R. Bhaskaran">R. Bhaskaran</div><span>Jul 18, 3:30 PM</span></li>
+              </ul>
+            </div>
+            <div class="dash-panel">
+              <h3>Recent Documents</h3>
+              <ul class="dash-list">
+                <li><div class="who">Sale Deed Draft.pdf</div><span>Jul 3</span></li>
+                <li><div class="who">Lease Agreement v2.pdf</div><span>Jun 29</span></li>
+                <li><div class="who">Trademark Certificate.pdf</div><span>Jun 20</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-cases" class="dash-section">
+        <div class="dash-panel">
+          <h3>All My Cases</h3>
+          <table class="dtable">
+            <thead><tr><th>Case</th><th>Practice Area</th><th>Advocate</th><th>Filed</th><th>Status</th></tr></thead>
+            <tbody>
+              <tr><td>Property Title Verification</td><td>Property Law</td><td>Arjun Mehta</td><td>May 2, 2026</td><td><span class="pill progress">In Progress</span></td></tr>
+              <tr><td>Commercial Lease Review</td><td>Corporate Law</td><td>R. Bhaskaran</td><td>Jun 10, 2026</td><td><span class="pill open">Open</span></td></tr>
+              <tr><td>Trademark Filing &ndash; &ldquo;Salem Weaves&rdquo;</td><td>Intellectual Property</td><td>Kavitha Rajendran</td><td>Mar 18, 2026</td><td><span class="pill closed">Closed</span></td></tr>
+              <tr><td>GST Assessment Response</td><td>Taxation</td><td>R. Bhaskaran</td><td>Jun 28, 2026</td><td><span class="pill pending">Pending</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="sec-appointments" class="dash-section">
+        <div class="dash-panel">
+          <h3>All Appointments</h3>
+          <ul class="dash-list">
+            <li><div class="who"><img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=100&auto=format&fit=crop" alt="Arjun Mehta">Arjun Mehta &mdash; Property Title Verification</div><span>Jul 12, 11:00 AM</span></li>
+            <li><div class="who"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=100&auto=format&fit=crop" alt="R. Bhaskaran">R. Bhaskaran &mdash; Commercial Lease Review</div><span>Jul 18, 3:30 PM</span></li>
+            <li><div class="who"><img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=100&auto=format&fit=crop" alt="Kavitha Rajendran">Kavitha Rajendran &mdash; General Consultation</div><span>Jun 30, 10:00 AM (Completed)</span></li>
+          </ul>
+        </div>
+        <div class="dash-panel">
+          <h3>Book a New Appointment</h3>
+          <div class="settings-form">
+            <div><label>Advocate</label><select><option>R. Bhaskaran</option><option>Kavitha Rajendran</option><option>Arjun Mehta</option></select></div>
+            <div><label>Preferred Date</label><input type="date"></div>
+            <div class="full"><label>Reason for Visit</label><textarea rows="3" placeholder="Briefly describe your matter"></textarea></div>
+          </div>
+          <button class="btn btn-gold" type="button" style="margin-top:20px;">Request Appointment</button>
+        </div>
+      </section>
+
+      <section id="sec-documents" class="dash-section">
+        <div class="dash-panel">
+          <h3>My Documents</h3>
+          <div class="doc-row"><div class="who"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/></svg>Sale Deed Draft.pdf</div><a href="#">Download</a></div>
+          <div class="doc-row"><div class="who"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/></svg>Lease Agreement v2.pdf</div><a href="#">Download</a></div>
+          <div class="doc-row"><div class="who"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/></svg>Trademark Certificate.pdf</div><a href="#">Download</a></div>
+          <div class="doc-row"><div class="who"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6"/></svg>GST Notice Response.pdf</div><a href="#">Download</a></div>
+        </div>
+      </section>
+
+      <section id="sec-messages" class="dash-section">
+        <div class="dash-panel">
+          <h3>Messages with Arjun Mehta</h3>
+          <div class="msg-thread">
+            <div class="msg-bubble in">Good morning Priya, the title search on the Fairlands property came back clean.<span class="time">9:14 AM</span></div>
+            <div class="msg-bubble out">That&rsquo;s great news, thank you. Should I bring the original documents on Friday?<span class="time">9:20 AM</span></div>
+            <div class="msg-bubble in">Yes, please bring the sale deed and the encumbrance certificate.<span class="time">9:22 AM</span></div>
+          </div>
+          <div class="settings-form"><div class="full"><textarea rows="2" placeholder="Type your message..."></textarea></div></div>
+          <button class="btn btn-gold" type="button" style="margin-top:14px;">Send Message</button>
+        </div>
+      </section>
+
+      <section id="sec-settings" class="dash-section">
+        <div class="dash-panel">
+          <h3>Account Settings</h3>
+          <div class="settings-form">
+            <div><label>Full Name</label><input type="text" value="Priya Ramaswamy"></div>
+            <div><label>Email Address</label><input type="email" value="priya.r@example.com"></div>
+            <div><label>Phone Number</label><input type="tel" value="+91 98765 43210"></div>
+            <div><label>Preferred Contact</label><select><option>Email</option><option>Phone</option><option>WhatsApp</option></select></div>
+            <div class="full"><label>New Password</label><input type="password" placeholder="Leave blank to keep current password"></div>
+          </div>
+          <button class="btn btn-dark" type="button" style="margin-top:22px;">Save Changes</button>
+        </div>
+        <div class="dash-panel">
+          <h3>Notification Preferences</h3>
+          <ul class="dash-list">
+            <li><div class="who">Email me about appointment reminders</div><span class="pill closed">Enabled</span></li>
+            <li><div class="who">SMS updates on case status changes</div><span class="pill closed">Enabled</span></li>
+            <li><div class="who">Monthly newsletter &amp; legal updates</div><span class="pill pending">Disabled</span></li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+  </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
