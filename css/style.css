@@ -224,7 +224,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   position:relative;min-height:92vh;
   padding:190px 0 190px;
   background:linear-gradient(100deg,rgba(9,17,30,.9) 34%,rgba(9,17,30,.6) 70%),
-             url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1800&auto=format&fit=crop') center/cover no-repeat;
+             url('../assets/images/civil-criminal-litigation.webp') center/cover no-repeat;
   overflow:hidden;
   display:flex;
   align-items:center;
@@ -628,7 +628,7 @@ footer .flinks svg{color:var(--gold);flex:none;}
 .auth-section{min-height:calc(100vh - 84px);display:grid;grid-template-columns:1fr 1fr;}
 .auth-visual{
   position:relative;background:linear-gradient(160deg,rgba(9,17,30,.92),rgba(9,17,30,.7)),
-  url('https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1400&auto=format&fit=crop') center/cover;
+  url('../assets/images/civil-criminal-litigation.webp') center/cover;
   display:flex;flex-direction:column;justify-content:flex-end;padding:60px;color:var(--white);
 }
 .auth-visual h2{color:var(--white);font-size:30px;max-width:380px;}
